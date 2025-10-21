@@ -1,0 +1,106 @@
+.navbar-brand {
+  font-weight: bold;
+  /* ทำให้ตัวอักษรหนาขึ้น */
+  color: #303f9f;
+  /* เปลี่ยนสีตัวอักษรเป็นน้ำเงิน */
+}
+
+.bg-gray {
+  background-color: #bdbdbd;
+  /* กำหนดสีพื้นหลัง */
+}
+
+.bg-white {
+  background-color: white;
+  /* กำหนดสีพื้นหลัง */
+}
+
+
+.fonts {
+  font-family: 'Mitr', sans-serif;
+  font-weight: 400;
+  /* กำหนดให้ใช้ฟอนต์ Regular (400) */
+}
+
+.sriracha-text {
+  font-family: 'Sriracha', cursive;
+  /* ใช้ฟอนต์ Sriracha */
+}
+
+.text-blue {
+  color: #1a237e;
+}
+
+p {
+  text-indent: 30px;
+  /* ย่อหน้าบรรทัดแรก 30px */
+}
+
+.itim-regular {
+  font-family: "Itim", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gradient-background {
+  background-image: linear-gradient(to right, #FAE0D8, #FCEEE2, #E0E0F3, #D4D2F2);
+
+}
+
+
+/* เปลี่ยนสีพื้นหลังและสีข้อความเมื่อลิงก์ถูกเลือก (มีคลาส active) */
+.navbar-nav .nav-link.active {
+  color: #fff;
+  /* เปลี่ยนสีข้อความเป็นสีขาว */
+  background-color: #8c7b5c;
+  /* เปลี่ยนสีพื้นหลัง */
+}
+
+
+/* หากไม่ต้องการให้กล่องนี้มีพื้นหลัง */
+.none {
+  background: none;
+  /* หรือ background: transparent; */
+}
+
+.big-text {
+  font-size: 2.5rem;
+  /* 1rem ≈ 16px */
+}
+
+.text-indigo {
+  color: #5c6bc0;
+}
+
+.header-brown {
+  background-color:#ffa726!important;
+}
+
+.header-brown .nav-link,
+.header-brown .navbar-brand {
+  color: #ffffff !important;
+}
+
+.header-brown .nav-link:hover {
+  color: #f5f5f5 !important;
+}
+
+.carousel-img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover; /* ป้องกันภาพบิดเบี้ยว */
+  margin: 0 auto; /* จัดให้อยู่ตรงกลางแนวนอน */
+  }
+
+  .custom-carousel {
+  width: fit-content;
+  height: fit-content;
+  margin: 0 auto;
+}
+
+.your-class {
+  background-color: #f0f0f0; /* สีพื้นหลัง */
+  padding: 10px 20px;        /* ระยะห่างระหว่างข้อความกับขอบ */
+  border-radius: 10px;       /* ทำให้ขอบมน */
+  display: inline-block;     /* ทำให้ขนาดกรอบพอดีกับข้อความ */
+}
